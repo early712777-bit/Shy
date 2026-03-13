@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>戰神塞特選房器</title>
+
+<style>
+
+body{
+background:#111;
+color:white;
+font-family:sans-serif;
+text-align:center;
+padding-top:80px;
+}
+
+button{
+padding:15px 40px;
+font-size:22px;
+border:none;
+border-radius:10px;
+background:#ff9800;
+color:white;
+margin-top:20px;
+}
+
+.result{
+font-size:28px;
+margin-top:30px;
+color:#FFD700;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>戰神塞特選房器</h1>
+
+<button onclick="pick()">開始選房</button>
+
+<div class="result" id="result"></div>
+
+<script>
+
+function pick(){
+
+let room=Math.floor(Math.random()*20)+1
+
+document.getElementById("result").innerHTML="推薦房間：VIP "+room
+
+}
+
+</script>
+
+</body>
+
+</html>
